@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BBAQuizMaster" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Main colors -->
+        <item name="colorPrimary">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/secondary_dark</item>
+        <item name="colorOnPrimaryContainer">@color/accent_blue</item>
+
+        <item name="colorSecondary">@color/accent_blue</item>
+        <item name="colorOnSecondary">@color/primary_dark</item>
+
+        <item name="android:windowBackground">@color/primary_dark</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+
+        <!-- Typography -->
+        <item name="textAppearanceHeadlineMedium">@style/AppTextAppearance.Headline</item>
+        <item name="textAppearanceBodyLarge">@style/AppTextAppearance.Body</item>
+    </style>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer Glow/Shadow -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#20000000" />
+        </shape>
+    </item>
+
+    <!-- Outer Gold Border (Spiky look simulated with padding) -->
+    <item android:top="2dp" android:left="2dp" android:right="2dp" android:bottom="2dp">
+        <shape android:shape="oval">
+            <stroke android:width="3dp" android:color="#C5A059" />
+            <solid android:color="#0D1E4C" />
+        </shape>
+    </item>
+
+    <!-- Inner Gold Circle -->
+    <item android:top="8dp" android:left="8dp" android:right="8dp" android:bottom="8dp">
+        <shape android:shape="oval">
+            <stroke android:width="1.5dp" android:color="#C5A059" />
+        </shape>
+    </item>
+</layer-list>

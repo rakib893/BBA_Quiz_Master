@@ -1,0 +1,54 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background with Red and Green Center Gradient -->
+    <path
+        android:pathData="M50,5A45,45 0,1 0,95 50A45,45 0,0 0,50 5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="50"
+                android:centerY="50"
+                android:gradientRadius="45"
+                android:type="radial">
+                <item
+                    android:color="#F42A41"
+                    android:offset="0.0" /> <!-- Red Center -->
+                <item
+                    android:color="#006A4E"
+                    android:offset="1.0" /> <!-- Green Edge -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Open Book (NU Symbol) -->
+    <path
+        android:pathData="M50,75 L25,65 L25,45 L50,55 L75,45 L75,65 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Graduation Cap with Tiger Stripes -->
+    <path
+        android:pathData="M25,40 L50,25 L75,40 L50,55 Z"
+        android:fillColor="#FF8C00" />
+
+    <!-- Tiger Stripes -->
+    <path
+        android:pathData="M35,35 L45,32 M55,32 L65,35 M42,45 L50,42 L58,45"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round" />
+
+    <!-- Torch (Moshal) -->
+    <path
+        android:pathData="M50,25 L50,15"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M47,15 Q50,5 53,15 Z"
+        android:fillColor="#FF4500" />
+
+</vector>

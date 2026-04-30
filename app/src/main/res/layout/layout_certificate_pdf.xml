@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/certificate_container"
+    android:layout_width="842px"
+    android:layout_height="595px"
+    android:background="@drawable/bg_cert_frame"
+    android:padding="30px">
+
+    <!-- Top Flourish Decoration -->
+    <LinearLayout
+        android:id="@+id/header_decoration"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_marginTop="10px">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5px"
+            android:background="#D4CDA4"
+            android:paddingHorizontal="60px"
+            android:paddingVertical="6px"
+            android:text="ACADEMIC EXCELLENCE RECOGNITION"
+            android:textColor="#FFFFFF"
+            android:textSize="12px"
+            android:textStyle="bold"
+            android:letterSpacing="0.2" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/header_decoration"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingTop="20px">
+
+        <!-- Main Title -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="serif"
+                android:text="CERTIFICATE"
+                android:textColor="#A69B7C"
+                android:textSize="46px"
+                android:textStyle="bold"
+                android:letterSpacing="0.05" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15px"
+                android:fontFamily="serif"
+                android:text="OF"
+                android:textColor="#A69B7C"
+                android:textSize="20px"
+                android:textStyle="italic" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="serif"
+                android:text="ACHIEVEMENT"
+                android:textColor="#A69B7C"
+                android:textSize="45px"
+                android:textStyle="bold"
+                android:letterSpacing="0.05" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10px"
+            android:text="THIS HONOR IS OFFICIALLY CONFERRED UPON"
+            android:textColor="#888888"
+            android:textSize="14px"
+            android:textStyle="bold"
+            android:letterSpacing="0.2" />
+
+        <!-- User Name -->
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15px">
+
+            <View
+                android:id="@+id/name_line_top"
+                android:layout_width="550px"
+                android:layout_height="1.5px"
+                android:background="#A69B7C"
+                android:layout_centerHorizontal="true"/>
+
+            <TextView
+                android:id="@+id/pdf_user_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/name_line_top"
+                android:layout_centerHorizontal="true"
+                android:fontFamily="cursive"
+                android:paddingVertical="8px"
+                android:text="Student Name"
+                android:textColor="#222222"
+                android:textSize="72px" />
+
+            <View
+                android:layout_width="550px"
+                android:layout_height="1.5px"
+                android:background="#A69B7C"
+                android:layout_below="@id/pdf_user_name"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="-5px"/>
+        </RelativeLayout>
+
+        <!-- Stats Section -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15px"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="40px"
+            android:paddingVertical="10px">
+
+            <TextView
+                android:id="@+id/pdf_rank"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GLOBAL RANK: #01"
+                android:textColor="#605E51"
+                android:textSize="16px"
+                android:textStyle="bold"
+                android:layout_marginEnd="60px"
+                android:letterSpacing="0.1"/>
+
+            <TextView
+                android:id="@+id/pdf_score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TOTAL SCORE: 5000"
+                android:textColor="#605E51"
+                android:textSize="16px"
+                android:textStyle="bold"
+                android:letterSpacing="0.1"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15px"
+            android:text="IN RECOGNITION OF"
+            android:textColor="#888888"
+            android:textSize="13px"
+            android:textStyle="bold"
+            android:letterSpacing="0.2" />
+
+        <TextView
+            android:layout_width="700px"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8px"
+            android:gravity="center"
+            android:lineSpacingExtra="6px"
+            android:text="In recognition of your exceptional academic performance and intellectual mastery demonstrated in the BBA Quiz Master challenge. This award serves as a testament to your hard work, dedication, and pursuit of excellence within the business administration community."
+            android:textColor="#555555"
+            android:textSize="14px"
+            android:fontFamily="serif" />
+
+        <!-- Bottom Layout -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20px">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="100px"
+                android:layout_centerVertical="true"
+                android:gravity="center"
+                android:orientation="vertical">
+                <View android:layout_width="180px" android:layout_height="1.5px" android:background="#A69B7C" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6px" android:text="BOARD CHAIRMAN" android:textColor="#888888" android:textSize="11px" android:textStyle="bold" android:letterSpacing="0.1" />
+            </LinearLayout>
+
+            <!-- Seal Decoration Fixed -->
+            <RelativeLayout
+                android:layout_width="120px"
+                android:layout_height="120px"
+                android:layout_centerInParent="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:gravity="center"
+                    android:text="SEAL OF\nEXCELLENCE"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11px"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="100px"
+                android:layout_centerVertical="true"
+                android:gravity="center"
+                android:orientation="vertical">
+                <View android:layout_width="180px" android:layout_height="1.5px" android:background="#A69B7C" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6px" android:text="ACADEMIC DIRECTOR" android:textColor="#888888" android:textSize="11px" android:textStyle="bold" android:letterSpacing="0.1" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+
+    <com.github.mikephil.charting.charts.BarChart android:id="@+id/pdf_category_chart" android:layout_width="1px" android:layout_height="1px" android:visibility="invisible" />
+
+</RelativeLayout>

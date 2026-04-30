@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1002766518222",
+    "project_id": "bbaquizmaster",
+    "storage_bucket": "bbaquizmaster.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002766518222:android:522719fd4e04fb4d25cd9f",
+        "android_client_info": {
+          "package_name": "com.rakib.bbaquizmaster"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1002766518222-alasns957c4e9o5j50f3np2c5tdadt55.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rakib.bbaquizmaster",
+            "certificate_hash": "7f180e1d17448b1d3085093c772ef326e9cdfb7a"
+          }
+        },
+        {
+          "client_id": "1002766518222-8p9m9iupq1i2jndo710c3jd58pcpqhbn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVzx5VneoVZGUUHFx2nPewKiL_1fJKwG4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1002766518222-8p9m9iupq1i2jndo710c3jd58pcpqhbn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
