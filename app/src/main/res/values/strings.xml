@@ -8,4 +8,11 @@
     <!-- Supabase Credentials (সুপাবেস ড্যাশবোর্ড থেকে এখানে বসান) -->
     <string name="supabase_url">https://ahkvvyvfcbzgjciarigw.supabase.co</string>
     <string name="supabase_anon_key">eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFoa3Z2eXZmY2J6Z2pjaWFyaWd3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzM5MTQyMzUsImV4cCI6MjA4OTQ5MDIzNX0.KZzOS8fq4Wf-dfEXXhx2KdlcEpOQUy-WL5QW1EY7M6Y</string>
+
+    <string-array name="languages_array">
+        <item>Bengali</item>
+        <item>English</item>
+        <item>Hindi</item>
+        <item>Arabic</item>
+    </string-array>
 </resources>

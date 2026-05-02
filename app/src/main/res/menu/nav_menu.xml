@@ -23,6 +23,11 @@
             android:icon="@drawable/ic_leaderboard"
             app:iconTint="@color/orange_500"
             android:title="Leaderboard" />
+        <item
+            android:id="@+id/nav_cover_generator"
+            android:icon="@drawable/ic_edit"
+            app:iconTint="#E91E63"
+            android:title="Cover Page Generator" />
     </group>
 
     <item android:title="Others">

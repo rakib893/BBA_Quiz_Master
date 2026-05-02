@@ -267,6 +267,8 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
             bottomNavigationView.setSelectedItemId(R.id.nav_certificates);
         } else if (id == R.id.nav_leaderboard) {
             bottomNavigationView.setSelectedItemId(R.id.nav_leaderboard);
+        } else if (id == R.id.nav_cover_generator) {
+            loadFragment(new CoverGeneratorFragment(), "Cover Page Generator");
         } else if (id == R.id.nav_about) {
             loadFragment(new AboutUsFragment(), "About Us");
         } else if (id == R.id.nav_logout) {
